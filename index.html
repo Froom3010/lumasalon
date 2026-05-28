@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luma — Salon Performance Intelligence</title>
+  <meta name="theme-color" content="#111111" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="mobile-frame">
+    <div class="status-bar"><span>9:41</span><span>●●● 5G ◐</span></div>
+    <section id="welcome" class="screen active">
+      <div class="orb one"></div><div class="orb two"></div>
+      <div class="hero">
+        <div class="app-icon">L</div>
+        <p class="overline">Business intelligence for salons</p>
+        <h1>Know what is driving your salon, every day.</h1>
+        <p class="sub">Luma turns appointments, services, rebooks and team activity into clear daily actions — without replacing your booking system.</p>
+      </div>
+      <div class="preview-card glass">
+        <div><span>Today’s revenue</span><strong>£1,840</strong></div>
+        <div class="spark"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <button class="cta" data-go="dashboard">Open live demo</button>
+      <button class="ghost" data-go="store">View business pitch</button>
+    </section>
+
+    <section id="dashboard" class="screen">
+      <header class="topbar">
+        <div><span class="kicker">Refined Salon</span><h2>Daily Command</h2></div>
+        <button class="avatar" data-go="settings">RB</button>
+      </header>
+
+      <div class="score-card">
+        <div><p>Salon score</p><strong>87</strong><span>Healthy day · 4 actions suggested</span></div>
+        <div class="ring">87%</div>
+      </div>
+
+      <div class="metric-grid">
+        <article><span>Revenue</span><strong>£1,840</strong><em>+14%</em></article>
+        <article><span>Bookings</span><strong>31</strong><em>3 walk-ins</em></article>
+        <article><span>Rebook rate</span><strong>68%</strong><em>+6%</em></article>
+        <article><span>No-show risk</span><strong>4</strong><em>Act now</em></article>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title"><h3>Smart actions</h3><span>Live</span></div>
+        <div class="action-list">
+          <div><b>12 clients due a rebook</b><p>Colour and BIAB clients likely to return this week.</p><button>Generate message</button></div>
+          <div><b>£95 upsell opportunity</b><p>Three clients match add-on services today.</p><button>View clients</button></div>
+          <div><b>2 high no-show risks</b><p>Send confirmation nudges before lunch.</p><button>Send reminders</button></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title"><h3>Busiest hours</h3><span>Today</span></div>
+        <div class="bars"><i style="height:45%"></i><i style="height:72%"></i><i style="height:82%"></i><i style="height:55%"></i><i style="height:38%"></i><i style="height:92%"></i><i style="height:76%"></i></div>
+      </div>
+
+      <nav class="tabbar">
+        <button class="tab active" data-go="dashboard">Home</button>
+        <button class="tab" data-go="clients">Clients</button>
+        <button class="tab" data-go="team">Team</button>
+        <button class="tab" data-go="store">Pitch</button>
+      </nav>
+    </section>
+
+    <section id="clients" class="screen">
+      <header class="topbar"><button class="back" data-go="dashboard">←</button><div><span class="kicker">Retention</span><h2>Client Signals</h2></div></header>
+      <div class="search">Search clients, service or action...</div>
+      <div class="list">
+        <div class="client"><div><b>Claire Hughes</b><p>Last visit 5 weeks ago · BIAB</p></div><span>Rebook</span></div>
+        <div class="client"><div><b>Megan Rice</b><p>Usually returns every 3 weeks</p></div><span>High</span></div>
+        <div class="client"><div><b>Aisling Quinn</b><p>Cancelled last appointment</p></div><span>Nudge</span></div>
+        <div class="client"><div><b>Jenna Moore</b><p>Birthday next week</p></div><span>Offer</span></div>
+      </div>
+    </section>
+
+    <section id="team" class="screen">
+      <header class="topbar"><button class="back" data-go="dashboard">←</button><div><span class="kicker">Performance</span><h2>Team View</h2></div></header>
+      <div class="leaderboard">
+        <div><b>Sophie</b><span>£620 · 92% booked</span><progress value="92" max="100"></progress></div>
+        <div><b>Maureen</b><span>£510 · 84% booked</span><progress value="84" max="100"></progress></div>
+        <div><b>Niamh</b><span>£390 · 76% booked</span><progress value="76" max="100"></progress></div>
+        <div><b>Chloe</b><span>£260 · 61% booked</span><progress value="61" max="100"></progress></div>
+      </div>
+    </section>
+
+    <section id="store" class="screen store-screen">
+      <header class="topbar"><button class="back" data-go="welcome">←</button><div><span class="kicker">App Store style</span><h2>Luma</h2></div></header>
+      <div class="store-hero">
+        <div class="app-icon large">L</div>
+        <div><h3>Luma</h3><p>Salon Performance Intelligence</p><small>For salons, nail bars, beauty clinics and barbers.</small></div>
+      </div>
+      <button class="cta" data-go="dashboard">Try demo</button>
+      <div class="store-metrics"><div><b>4.9</b><span>rating</span></div><div><b>£49</b><span>per month</span></div><div><b>Zero</b><span>booking swap</span></div></div>
+      <div class="screenshot-strip">
+        <div>Daily Command</div><div>Client Signals</div><div>Team View</div>
+      </div>
+      <div class="panel"><h3>Why businesses buy it</h3><p>Luma gives salon owners a clean daily view of revenue, rebook gaps, no-show risk, staff performance and upsell opportunities — all packaged as simple actions, not spreadsheets.</p></div>
+    </section>
+
+    <section id="settings" class="screen">
+      <header class="topbar"><button class="back" data-go="dashboard">←</button><div><span class="kicker">Workspace</span><h2>Settings</h2></div></header>
+      <div class="panel"><h3>Refined Salon</h3><p>Connected demo workspace · Ballynahinch</p></div>
+      <button class="cta" data-go="welcome">Sign out</button>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
